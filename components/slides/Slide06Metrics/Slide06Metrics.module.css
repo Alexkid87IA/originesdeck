@@ -1,0 +1,145 @@
+.slide {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 60px;
+}
+
+.content {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  color: var(--black);
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.metricCard {
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: var(--border-radius);
+  background: var(--gray-100);
+  position: relative;
+}
+
+.metricValue {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.metricLabel {
+  font-size: 16px;
+  color: var(--gray-600);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.metricGrowth {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--success);
+  background: rgba(0, 170, 0, 0.1);
+  padding: 4px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.additionalMetrics {
+  background: var(--black);
+  color: var(--white);
+  padding: 40px;
+  border-radius: var(--border-radius);
+}
+
+.metricRow {
+  display: grid;
+  grid-template-columns: 200px 1fr 80px;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.metricRow:last-child {
+  margin-bottom: 0;
+}
+
+.metricTitle {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.metricBar {
+  height: 8px;
+  background: var(--gray-700);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 1s ease-out;
+}
+
+.metricPercent {
+  text-align: right;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  .metricCard {
+    padding: 24px 16px;
+  }
+  
+  .metricValue {
+    font-size: 32px;
+  }
+  
+  .additionalMetrics {
+    padding: 30px 20px;
+  }
+  
+  .metricRow {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .metricPercent {
+    text-align: center;
+  }
+}

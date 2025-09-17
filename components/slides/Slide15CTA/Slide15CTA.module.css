@@ -1,0 +1,222 @@
+.slide {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--black) 0%, var(--gray-700) 100%);
+  color: var(--white);
+  padding: 60px;
+}
+
+.content {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 50px;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 24px;
+  font-weight: 300;
+  color: var(--gray-200);
+  line-height: 1.4;
+}
+
+.opportunity {
+  margin-bottom: 50px;
+}
+
+.opportunityCard {
+  background: var(--accent);
+  padding: 40px;
+  border-radius: var(--border-radius);
+  margin-bottom: 40px;
+}
+
+.opportunityCard h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.highlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.value {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.label {
+  font-size: 16px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.contact {
+  margin-bottom: 50px;
+}
+
+.contact h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contactMethod {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius);
+  text-align: left;
+}
+
+.methodIcon {
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.methodInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.methodInfo strong {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.methodInfo span {
+  font-size: 14px;
+  color: var(--gray-200);
+}
+
+.footer {
+  margin-bottom: 40px;
+  padding: 30px 0;
+  border-top: 1px solid var(--gray-600);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.tagline {
+  font-size: 16px;
+  color: var(--gray-200);
+  margin-bottom: 16px;
+}
+
+.social {
+  font-size: 14px;
+  color: var(--gray-600);
+}
+
+.inspirationalQuote {
+  font-size: 20px;
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 300;
+  padding: 20px;
+  border-left: 4px solid var(--accent);
+  background: rgba(0, 102, 255, 0.1);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 40px;
+  }
+  
+  .subtitle {
+    font-size: 20px;
+  }
+  
+  .opportunityCard {
+    padding: 30px 20px;
+  }
+  
+  .opportunityCard h2 {
+    font-size: 28px;
+  }
+  
+  .highlights {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .value {
+    font-size: 28px;
+  }
+  
+  .contact h3 {
+    font-size: 24px;
+  }
+  
+  .contactMethod {
+    padding: 16px;
+  }
+  
+  .methodIcon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .methodInfo strong {
+    font-size: 16px;
+  }
+  
+  .inspirationalQuote {
+    font-size: 18px;
+    padding: 16px;
+  }
+}

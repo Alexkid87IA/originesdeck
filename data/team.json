@@ -1,0 +1,44 @@
+[
+  {
+    "id": "alexandre-martin",
+    "name": "Alexandre Martin",
+    "role": "CEO & Fondateur",
+    "description": "10 ans d'expérience dans le digital. Ancien Google, 3 exits réussies dans le secteur média.",
+    "expertise": ["Strategy", "Digital", "Leadership"]
+  },
+  {
+    "id": "sarah-dubois",
+    "name": "Sarah Dubois",
+    "role": "CTO",
+    "description": "8 ans développement produit. Ex-Meta, Lead technique sur des projets à forte scalabilité.",
+    "expertise": ["Technology", "Product", "Engineering"]
+  },
+  {
+    "id": "thomas-bernard",
+    "name": "Thomas Bernard",
+    "role": "Head of Investment",
+    "description": "12 ans en finance d'investissement. Ex-Goldman Sachs, spécialiste des médiastech.",
+    "expertise": ["Finance", "Investment", "M&A"]
+  },
+  {
+    "id": "marie-leroy",
+    "name": "Marie Leroy",
+    "role": "Creative Director",
+    "description": "7 ans dans la création de contenu. Multi-récompensée, experte en stratégies créatives.",
+    "expertise": ["Creative", "Content", "Branding"]
+  },
+  {
+    "id": "julien-moreau",
+    "name": "Julien Moreau",
+    "role": "Head of Operations",
+    "description": "6 ans en opérations. Ex-consultant McKinsey, expert en optimisation et scaling.",
+    "expertise": ["Operations", "Process", "Scaling"]
+  },
+  {
+    "id": "camille-roussel",
+    "name": "Camille Roussel",
+    "role": "Head of Community",
+    "description": "5 ans community management. Ancienne responsable communauté chez Webedia.",
+    "expertise": ["Community", "Social Media", "Engagement"]
+  }
+]

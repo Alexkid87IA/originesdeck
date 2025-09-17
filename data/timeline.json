@@ -1,0 +1,52 @@
+{
+  "phases": [
+    {
+      "id": "phase-1",
+      "name": "Phase 1 - Consolidation",
+      "period": "Q1-Q2 2025",
+      "milestones": [
+        "Finaliser les 13 programmes Saison 2",
+        "Atteindre 5M d'abonnés cumulés",
+        "Lever 1M€ seed round",
+        "Lancer la plateforme investisseurs beta"
+      ],
+      "budget": "250K€ - 1M€",
+      "objectives": "Consolider la base et préparer le scaling"
+    },
+    {
+      "id": "phase-2",
+      "name": "Phase 2 - Expansion",
+      "period": "Q3-Q4 2025",
+      "milestones": [
+        "Lancer officiellement la plateforme",
+        "Onboarder 20 nouveaux créateurs",
+        "Atteindre 3M€ de CA annuel",
+        "Expansion équipe (15 personnes)"
+      ],
+      "budget": "1M€ - 3M€",
+      "objectives": "Scaler l'activité et confirmer le product-market fit"
+    },
+    {
+      "id": "phase-3",
+      "name": "Phase 3 - International",
+      "period": "2026",
+      "milestones": [
+        "Expansion Europe (UK, Allemagne)",
+        "Série A (5M€)",
+        "10M€ de CA annuel",
+        "IPO preparation"
+      ],
+      "budget": "5M€ - 15M€",
+      "objectives": "Devenir leader européen de l'investissement créatif"
+    }
+  ],
+  "exitStrategy": {
+    "timeline": "2027-2030",
+    "options": [
+      "Acquisition stratégique (TF1, Canal+, Webedia)",
+      "Introduction en bourse (Euronext Growth)",
+      "Management buy-out"
+    ],
+    "expectedValuation": "50M€ - 150M€"
+  }
+}

@@ -1,0 +1,181 @@
+.slide {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 60px;
+}
+
+.content {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 50px;
+  color: var(--black);
+}
+
+.revenueOverview {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.totalRevenue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  background: var(--accent);
+  color: var(--white);
+  border-radius: var(--border-radius);
+}
+
+.amount {
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.label {
+  font-size: 20px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.revenueBreakdown {
+  margin-bottom: 50px;
+}
+
+.revenueStream {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.revenueStream:last-child {
+  border-bottom: none;
+}
+
+.streamInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.streamName {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--black);
+}
+
+.streamAmount {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.progressBar {
+  width: 300px;
+  height: 8px;
+  background: var(--gray-200);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 1s ease-out;
+}
+
+.percentage {
+  font-weight: 600;
+  color: var(--accent);
+  min-width: 40px;
+  text-align: right;
+}
+
+.projections {
+  text-align: center;
+  padding: 40px;
+  background: var(--gray-100);
+  border-radius: var(--border-radius);
+}
+
+.projections h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: var(--black);
+}
+
+.projectionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.projection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projectionValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.projectionLabel {
+  font-size: 14px;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .totalRevenue {
+    padding: 30px;
+  }
+  
+  .amount {
+    font-size: 42px;
+  }
+  
+  .revenueStream {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .progressBar {
+    width: 100%;
+  }
+  
+  .projectionGrid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

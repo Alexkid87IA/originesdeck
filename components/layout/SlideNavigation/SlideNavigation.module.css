@@ -1,0 +1,98 @@
+.navigation {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1002;
+  color: white;
+}
+
+.left, .right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.homeBtn {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+.homeBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navBtn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.navBtn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.navBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.slideCounter {
+  font-weight: 500;
+  min-width: 60px;
+  text-align: center;
+}
+
+.actionBtn {
+  background: none;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.actionBtn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .navigation {
+    bottom: 10px;
+    padding: 8px 16px;
+    gap: 12px;
+  }
+  
+  .homeBtn, .actionBtn {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  
+  .slideCounter {
+    min-width: 50px;
+    font-size: 14px;
+  }
+}

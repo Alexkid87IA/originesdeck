@@ -1,0 +1,153 @@
+.slide {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 60px;
+}
+
+.content {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  color: var(--black);
+}
+
+.marketData {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+  align-items: center;
+}
+
+.marketSize {
+  text-align: center;
+}
+
+.marketSize h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: var(--black);
+}
+
+.marketMetric {
+  margin-bottom: 20px;
+}
+
+.value {
+  display: block;
+  font-size: 54px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.label {
+  font-size: 18px;
+  color: var(--gray-600);
+}
+
+.growth {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.segment {
+  padding: 20px;
+  text-align: center;
+  border-radius: var(--border-radius);
+  background: var(--gray-100);
+}
+
+.segmentValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.segmentLabel {
+  font-size: 14px;
+  color: var(--gray-600);
+  font-weight: 500;
+}
+
+.opportunity {
+  text-align: center;
+  padding: 40px;
+  background: var(--accent);
+  color: var(--white);
+  border-radius: var(--border-radius);
+}
+
+.opportunity h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.opportunity p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .marketData {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .marketSize h2 {
+    font-size: 24px;
+  }
+  
+  .value {
+    font-size: 42px;
+  }
+  
+  .segments {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .opportunity {
+    padding: 30px 20px;
+  }
+  
+  .opportunity h3 {
+    font-size: 24px;
+  }
+  
+  .opportunity p {
+    font-size: 16px;
+  }
+}

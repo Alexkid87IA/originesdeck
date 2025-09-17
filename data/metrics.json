@@ -1,0 +1,38 @@
+[
+  {
+    "id": "revenue",
+    "label": "Chiffre d'affaires généré",
+    "value": "2,5M€",
+    "description": "Revenus cumulés depuis le lancement"
+  },
+  {
+    "id": "subscribers",
+    "label": "Abonnés cumulés",
+    "value": "3M+",
+    "description": "Across all platforms and programs"
+  },
+  {
+    "id": "margin",
+    "label": "Marge EBITDA",
+    "value": "40%",
+    "description": "Rentabilité opérationnelle"
+  },
+  {
+    "id": "satisfaction",
+    "label": "Taux de satisfaction",
+    "value": "85%",
+    "description": "Créateurs et investisseurs"
+  },
+  {
+    "id": "roi",
+    "label": "ROI moyen investisseurs",
+    "value": "156%",
+    "description": "Retour sur investissement"
+  },
+  {
+    "id": "retention",
+    "label": "Rétention créateurs",
+    "value": "92%",
+    "description": "Fidélisation des talents"
+  }
+]

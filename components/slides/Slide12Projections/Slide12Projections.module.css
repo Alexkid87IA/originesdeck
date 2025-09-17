@@ -1,0 +1,203 @@
+.slide {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  padding: 60px;
+}
+
+.content {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 16px;
+  color: var(--black);
+}
+
+.subtitle {
+  font-size: 20px;
+  text-align: center;
+  color: var(--gray-600);
+  margin-bottom: 40px;
+}
+
+.projectionsTable {
+  margin-bottom: 40px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  border: 1px solid var(--gray-200);
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  background: var(--black);
+  color: var(--white);
+  padding: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  padding: 20px;
+  border-bottom: 1px solid var(--gray-200);
+  text-align: center;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.tableRow:hover {
+  background: var(--gray-100);
+}
+
+.tableRow:last-child {
+  border-bottom: none;
+}
+
+.current {
+  background: rgba(0, 102, 255, 0.05);
+  border-left: 4px solid var(--accent);
+}
+
+.year {
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--black);
+}
+
+.revenue {
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.users, .creators {
+  font-weight: 500;
+  color: var(--gray-700);
+}
+
+.keyMetrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.metric {
+  text-align: center;
+  padding: 30px 20px;
+  background: var(--accent);
+  color: var(--white);
+  border-radius: var(--border-radius);
+}
+
+.metricValue {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  line-height: 1;
+}
+
+.metricLabel {
+  font-size: 16px;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.assumptions {
+  background: var(--gray-100);
+  padding: 30px;
+  border-radius: var(--border-radius);
+}
+
+.assumptions h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--black);
+  text-align: center;
+}
+
+.assumptionsList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.assumption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.assumptionTitle {
+  font-weight: 600;
+  color: var(--black);
+  font-size: 14px;
+}
+
+.assumption span:last-child {
+  color: var(--gray-600);
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  
+  .projectionsTable {
+    font-size: 14px;
+  }
+  
+  .tableHeader,
+  .tableRow {
+    padding: 16px 12px;
+  }
+  
+  .keyMetrics {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .metric {
+    padding: 24px 16px;
+  }
+  
+  .metricValue {
+    font-size: 28px;
+  }
+  
+  .assumptions {
+    padding: 24px;
+  }
+  
+  .assumptions h3 {
+    font-size: 20px;
+  }
+  
+  .assumptionsList {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

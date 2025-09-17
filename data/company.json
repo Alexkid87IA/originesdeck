@@ -1,0 +1,22 @@
+{
+  "name": "Origines Media",
+  "founded": "2023",
+  "location": "Paris, France",
+  "description": "Plateforme d'investissement et création de contenu digital",
+  "vision": {
+    "title": "Notre mission",
+    "description": "Démocratiser l'accès aux opportunités d'investissement dans l'économie créative française tout en offrant aux créateurs les outils et ressources nécessaires pour développer leur activité.",
+    "features": [
+      "Écosystème créateurs-investisseurs unique",
+      "Technologie d'analyse de performance avancée",
+      "Accompagnement 360° des talents",
+      "Vision internationale et scalable"
+    ]
+  },
+  "values": [
+    "Innovation",
+    "Collaboration",
+    "Excellence",
+    "Transparence"
+  ]
+}

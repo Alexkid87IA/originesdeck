@@ -1,0 +1,55 @@
+{
+  "currentRound": {
+    "type": "Seed",
+    "amount": "1M€",
+    "valuation": "8M€",
+    "status": "En cours",
+    "timeline": "Q1 2025"
+  },
+  "options": [
+    {
+      "id": "angel",
+      "name": "Angel Investor",
+      "minimumAmount": "25K€ - 100K€",
+      "benefits": [
+        "Accès exclusif aux métriques",
+        "Updates mensuels détaillés",
+        "Networking events trimestriels",
+        "Advisory opportunities"
+      ],
+      "expectedReturn": "15-25x sur 5-7 ans"
+    },
+    {
+      "id": "venture",
+      "name": "Venture Capital",
+      "minimumAmount": "100K€ - 500K€",
+      "benefits": [
+        "Siège au conseil d'administration",
+        "Accès aux données en temps réel",
+        "Co-investissement sur futurs rounds",
+        "Due diligence privilégiée",
+        "Exit strategy partagée"
+      ],
+      "expectedReturn": "20-40x sur 5-7 ans"
+    },
+    {
+      "id": "strategic",
+      "name": "Strategic Partner",
+      "minimumAmount": "500K€+",
+      "benefits": [
+        "Partenariat commercial privilégié",
+        "Intégration technologique",
+        "Co-développement produits",
+        "Accès exclusif aux talents",
+        "Synergies opérationnelles"
+      ],
+      "expectedReturn": "25-50x sur 5-7 ans"
+    }
+  ],
+  "useOfFunds": {
+    "team": 40,
+    "technology": 30,
+    "marketing": 20,
+    "operations": 10
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "iamania",
+    "name": "IAMANIA",
+    "description": "Programme dédié à l'intelligence artificielle et aux nouvelles technologies, explorant les impacts sur la société moderne.",
+    "status": "Lancé",
+    "audience": "450K abonnés",
+    "expectedROI": "180%"
+  },
+  {
+    "id": "agent-smith",
+    "name": "L'Agent Smith",
+    "description": "Analyse critique des systèmes et de la société, avec une approche unique et décalée sur l'actualité.",
+    "status": "En cours",
+    "audience": "320K abonnés",
+    "expectedROI": "120%"
+  },
+  {
+    "id": "us",
+    "name": "US",
+    "description": "Programme géopolitique analysant les relations internationales et les enjeux américains.",
+    "status": "Lancé",
+    "audience": "280K abonnés",
+    "expectedROI": "150%"
+  },
+  {
+    "id": "gaming-central",
+    "name": "Gaming Central",
+    "description": "Hub gaming avec reviews, analyses et couverture esport pour la communauté française.",
+    "status": "Développement",
+    "audience": "200K abonnés",
+    "expectedROI": "100%"
+  },
+  {
+    "id": "tech-review",
+    "name": "Tech Review",
+    "description": "Tests et analyses des dernières innovations technologiques et gadgets.",
+    "status": "Planifié",
+    "audience": "150K abonnés",
+    "expectedROI": "90%"
+  },
+  {
+    "id": "food-stories",
+    "name": "Food Stories",
+    "description": "Découverte culinaire et gastronomie avec une approche narrative unique.",
+    "status": "En cours",
+    "audience": "180K abonnés",
+    "expectedROI": "110%"
+  },
+  {
+    "id": "crypto-decoded",
+    "name": "Crypto Decoded",
+    "description": "Décryptage accessible du monde des cryptomonnaies et de la blockchain.",
+    "status": "Planifié",
+    "audience": "120K abonnés",
+    "expectedROI": "85%"
+  },
+  {
+    "id": "mindful-living",
+    "name": "Mindful Living",
+    "description": "Bien-être, développement personnel et lifestyle conscient.",
+    "status": "Développement",
+    "audience": "140K abonnés",
+    "expectedROI": "95%"
+  },
+  {
+    "id": "startup-decoded",
+    "name": "Startup Decoded",
+    "description": "Immersion dans l'écosystème startup français et international.",
+    "status": "En cours",
+    "audience": "110K abonnés",
+    "expectedROI": "80%"
+  },
+  {
+    "id": "culture-connect",
+    "name": "Culture Connect",
+    "description": "Pont entre cultures et générations à travers l'art et la société.",
+    "status": "Planifié",
+    "audience": "90K abonnés",
+    "expectedROI": "75%"
+  },
+  {
+    "id": "green-future",
+    "name": "Green Future",
+    "description": "Solutions durables et transition écologique pour un avenir responsable.",
+    "status": "Développement",
+    "audience": "130K abonnés",
+    "expectedROI": "88%"
+  },
+  {
+    "id": "money-talks",
+    "name": "Money Talks",
+    "description": "Éducation financière accessible et conseils d'investissement pour tous.",
+    "status": "Lancé",
+    "audience": "160K abonnés",
+    "expectedROI": "105%"
+  },
+  {
+    "id": "creator-lab",
+    "name": "Creator Lab",
+    "description": "Formation et accompagnement des créateurs de contenu émergents.",
+    "status": "En cours",
+    "audience": "85K abonnés",
+    "expectedROI": "70%"
+  }
+]
